@@ -14,7 +14,6 @@ I'm a Computer Science undergraduate interested in Artificial Intelligence, Mach
 - Currently pursuing AI/ML training at **iHub-Data, IIIT Hyderabad**.
 - Interested in Applied Machine Learning, Cognitive Science, Human Behaviour, and Decision-Making.
 - Developed **MindWell AI**, an ML-based project for predicting students' mental health scores using social media and lifestyle data.
-- Completed a **MeitY-funded Divyang-SARTHI internship** in Web Development and Software Testing.
 - Exploring how AI/ML techniques can help us understand human behaviour and cognition.
 - Open to research internships, collaborations, and learning opportunities.
 
