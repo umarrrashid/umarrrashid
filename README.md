@@ -1,23 +1,22 @@
+<h1 align="center">Hey, I'm Umar Rashid</h1>
 
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm umarrrashid</h1>
+<h3 align="center">Computer Science Undergraduate | Exploring AI, Machine Learning & Deep Learning</h3>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<p align="center">
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+</p>
 
 ## About Me
 
-<em>
-I am a Computer Science undergraduate with a strong interest in Artificial Intelligence, Machine Learning, Deep Learning, and Cognitive Science.
+I'm a Computer Science undergraduate interested in Artificial Intelligence, Machine Learning, Deep Learning, and Cognitive Science.
 
-Currently pursuing AI/ML training at iHub-Data, IIIT Hyderabad, I am exploring machine learning techniques and their applications to real-world problems.
-
-I developed MindWell AI, a supervised machine learning project focused on predicting students' mental health scores using social media usage and lifestyle data.
-
-My research interests include Applied Machine Learning, Cognitive Science, Human Behaviour, and Decision-Making. I am particularly interested in exploring how AI/ML can help us understand human behaviour and cognition.
-
-I have also completed a Web Development and Software Testing internship under the MeitY-funded Divyang-SARTHI Project.
-
-Open to research internships, collaborative projects, and opportunities to learn and contribute to the AI/ML research community.
-</em>
+- B.Tech in Computer Science at Maulana Azad National Urdu University (MANUU).
+- Currently pursuing AI/ML training at **iHub-Data, IIIT Hyderabad**.
+- Interested in Applied Machine Learning, Cognitive Science, Human Behaviour, and Decision-Making.
+- Developed **MindWell AI**, an ML-based project for predicting students' mental health scores using social media and lifestyle data.
+- Completed a **MeitY-funded Divyang-SARTHI internship** in Web Development and Software Testing.
+- Exploring how AI/ML techniques can help us understand human behaviour and cognition.
+- Open to research internships, collaborations, and learning opportunities.
 
 ## Research Interests
 
@@ -28,7 +27,23 @@ Open to research internships, collaborative projects, and opportunities to learn
 - Decision-Making and Risk Perception
 - Applied Machine Learning
 
-## GitHub Stats & Trophies
+## Featured Project
+
+### MindWell AI
+
+A supervised machine learning project that predicts students' mental health scores using social media usage and lifestyle factors.
+
+- Data preprocessing and exploratory data analysis
+- Machine learning model development and evaluation
+- Random Forest and Linear Regression
+- Streamlit-based deployment
+
+[View Project](https://github.com/umarrrashid)
+
+## Languages & Technologies
+
+### Programming Languages
+
 
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=github_readme&amp;utm_campaign=header_image&amp;utm_content=umarrrashid"><img src="https://www.gitskins.com/api/section/stats?username=umarrrashid&theme=github-dark&mode=dark" alt="umarrrashid's GitHub Stats" width="49%" /></a>
