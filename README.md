@@ -3,7 +3,14 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em>✏️
+I am a Computer Science undergraduate with a strong interest in Artificial Intelligence, Machine Learning, and Deep Learning.
+
+Currently pursuing AI/ML training at IIIT Hyderabad, I am exploring machine learning techniques and their applications to real-world problems. I have developed MindWell AI, a supervised machine learning project focused on predicting student's mental health scores using social media and lifestyle data.
+
+My research interests include Applied Machine Learning, Cognitive Science and Human Behaviour. I am passionate about learning, exploring research problems and building technology-driven solutions.
+
+Open to research internships, collaborative projects and opportunities to learn and contribute to the AI/ML research community.</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
